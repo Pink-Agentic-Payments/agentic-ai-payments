@@ -74,7 +74,7 @@ This table is built from the [agentic-payments-readiness](https://github.com/Pin
 | **Publisher (self-scored)** | | | | | | | | |
 | **Pink Agentic AI Payments** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | not found |
 
-Pink Agentic AI Payments is included as a row, labeled **publisher; self-scored; sandbox stage**, scored under the identical 7-dimension methodology applied to the other 16 companies — not an independent third-party assessment of Pink. See the dataset's ["How Pink Agentic AI Payments compares"](https://github.com/Pink-Agentic-Payments/agentic-payments-readiness#how-pink-agentic-ai-payments-compares) section for the sourced detail behind Pink's row, including where it is explicitly behind (no x402/AP2/ACP/Visa TAP/Mastercard Agent Pay support; early access, production not yet available; no published production pricing).
+Pink Agentic AI Payments is included as a row, labeled **publisher; self-scored; sandbox stage**, scored under the identical 7-dimension methodology applied to the other 16 companies — not an independent third-party assessment of Pink. See the dataset's ["How Pink Agentic AI Payments compares"](https://github.com/Pink-Agentic-Payments/agentic-payments-readiness#how-pink-agentic-ai-payments-compares) section for the sourced detail behind Pink's row, including where it is explicitly behind (no x402/AP2/ACP/Visa TAP/Mastercard Agent Pay support). At the dataset's access date production was not yet available; a decision-only production pilot launched on 2026-10-27 at $99/month (https://pinkwallet.com/agentic/pilot/?utm_source=github&utm_medium=readme&utm_campaign=agentic-ai-payments).
 
 Full per-check detail, every quote, and the raw CSV: [agentic-payments-readiness](https://github.com/Pink-Agentic-Payments/agentic-payments-readiness) · [Hugging Face dataset viewer](https://huggingface.co/datasets/Agentic-Payment/agentic-payments-readiness).
 
@@ -96,7 +96,7 @@ No two providers name these the same way or enforce them at the same point (auth
 
 ## Try it: Pink Agentic AI Payments sandbox
 
-[Pink Agentic AI Payments](https://pinkwallet.com/agentic/) (by PinkWallet) is the approval layer between AI agents and company money: plain-language rules, per-agent budgets and human approvals decide each payment before a single-use card or bank transfer is issued. **Status: early access — a live public sandbox with test credentials; production is not yet available; no real money moves.**
+[Pink Agentic AI Payments](https://pinkwallet.com/agentic/) (by PinkWallet) is the approval layer between AI agents and company money: plain-language rules, per-agent budgets and human approvals decide each payment before it is made. **Status: a free public sandbox with test credentials (no real money moves), plus a decision-only production pilot at $99/month or 99 USDT: Pink decides allow, block or ask a person, and your own Stripe, card or bank pays. Details: https://pinkwallet.com/agentic/pilot/?utm_source=github&utm_medium=readme&utm_campaign=agentic-ai-payments**
 
 **1. Create a free workspace** (no signup, no sales call):
 
